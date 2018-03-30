@@ -10,10 +10,8 @@ After copying into /geodata/weppcloud_runs/ run the set_wd.py script
 
 To install Notepadqq from Ubuntu, simply run the following commands in a terminal:
 
-`
+~~~
 sudo add-apt-repository ppa:notepadqq-team/notepadqq
-
 sudo apt-get update
-
 sudo apt-get install notepadqq
-`
+~~~
