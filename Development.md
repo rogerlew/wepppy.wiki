@@ -12,6 +12,8 @@ To install Notepadqq from Ubuntu, simply run the following commands in a termina
 
 `
 sudo add-apt-repository ppa:notepadqq-team/notepadqq
+
 sudo apt-get update
+
 sudo apt-get install notepadqq
 `
