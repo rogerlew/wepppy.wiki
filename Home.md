@@ -10,3 +10,15 @@
 
 
 # The WEPP model
+
+## Model Background
+
+## Main Processes
+
+# WEPPcloud Interfaces
+
+WEPPcloud is an online interface that allows users to run WEPP, and other models, without explicit knowledge of GIS or even the area being modeled. WEPPcloud provides a set of interfaces and parameterization for a variety of modeling purposes.
+
+## WEPPcloud US interface
+
+This interface is for the continental US. As with all the US interfaces the hillslopes are delineated from the 2011 National Elevation Dataset (NED) 30m. The managements are based on USGS NLCD 2016. Soils are parameterized based on 
