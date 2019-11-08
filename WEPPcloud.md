@@ -10,6 +10,37 @@ WEPPcloud is a Python Flask web interface for running WEPP (and other hydrologic
 
 WEPPcloud allows anonymous users to create and store model runs. Users can also create accounts to access "PowerUser" features or to find and collaborate on model runs with other users. By default, anonymous runs are always publicly available via the URL to the project. Be aware, that any resources, such as soil burn severity maps, that are uploaded to the interface would be publically available. If logged in the created runs are private by default and are only available to the project owner and collaborators. Private runs can be made publically available if collaborators wish to share them. It is suggested that the runs also be made "Read Only" to avoid having viewers accidently alter the model results.
 
-## WEPPcloud US interface
+## WEPPcloud interfaces
+
+WEPPcould can be used for a variety of purposes from agricultural and Pre- and Post-fire forest/rangeland erosion prediction. To accomodate the range of potential applications multiple WEPPcloud interfaces have been developed for several different regions and applications.
+
+### US (United States)
+
+This interface is for the continental United States. 
+
+### US PEP (Post-Fire Erosion Prediction)
+
+This interface is for the continental United States. Soils and landuses are parameterized based on soil severity burn maps uploaded by the user.
+
+### US PEP-RRED (Post-Fire Erosion Prediction - Rapid Response Erosion Database)
+
+This interface is for the continental United States. Soils and landuses are parameterized based on soil severity burn maps uploaded by the user. The soils are obtained from the RRED.
+
+### LT (Lake Tahoe)
+
+This interface is for the Lake Tahoe Basin. The interface utilizes phosphorus soil samples to estimate P loading. The channel erosion parameters have been calibrated for the western shore.
+
+### LT-Fire (Lake Tahoe)
+
+This interface is for the Lake Tahoe Basin. Soil Burn Severity is estimated from a random forest classification model developed specifically for Lake Tahoe. This interface also incorporates phosphorus soil data.
+
+### Portland
+
+### US RHEM (Rangeland Hydrology Erosion Modeling)
+
+### EU (Europe)
+
+### EU-PEP (Europe Post-Fire Erosion Prediction.
+
 
 This interface is for the continental US. As with all the US interfaces, the hillslopes are delineated from the 2011 National Elevation Dataset (NED) 30m. The managements are based on USGS NLCD 2016. Soils are parameterized based on SSURGO where available and STASTGO where SSURGO is not available.
