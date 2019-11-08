@@ -36,11 +36,16 @@ This interface is for the Lake Tahoe Basin. Soil Burn Severity is estimated from
 
 ### Portland
 
+This interface is for the Portland Municipal Watershed. SSURGO is not available for the entire watershed, so this interface parameterizes soils based on a soil survey conducted by Portland.
+
 ### US RHEM (Rangeland Hydrology Erosion Modeling)
+
+This interface provides a watershed scale online interface for RHEM. It parameterizes soils based on cover values obtained from the NLCD 2016 Shrubland database.
 
 ### EU (Europe)
 
+This interface is for Europe.
+
 ### EU-PEP (Europe Post-Fire Erosion Prediction.
 
-
-This interface is for the continental US. As with all the US interfaces, the hillslopes are delineated from the 2011 National Elevation Dataset (NED) 30m. The managements are based on USGS NLCD 2016. Soils are parameterized based on SSURGO where available and STASTGO where SSURGO is not available.
+This interface is for Europe. Soils and landuses are parameterized based on soil severity burn maps uploaded by the user.
