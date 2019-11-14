@@ -12,6 +12,13 @@ WEPPcloud projects are also referred to as runs, as in _model runs_. To start a 
 
 This creates a new project folder on the server.
 
+### RunID and Interface Config
+
+The newly created project has a unique RunID, underlined in red. This RunID is unique for every project and can be used to return to the project as well as for debugging purposes. In the cloud a project folder is created with this RunID.
+
+A large array of functionality is provided by WEPPcloud through the use of interface configurations. Each interface has a configuration file ("config file") that can specify specific boundaries for the interface as well as specific datasets and processing for the interface. The config is specified after the RunID in the url. In the image below it is underlined in blue.
+
+![RunID and Interface Config](https://user-images.githubusercontent.com/3652906/68883157-4ee25080-06c5-11ea-9b69-66f314c5a7ed.png)
 
 ## Control Components
 
