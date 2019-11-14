@@ -74,3 +74,7 @@ The next step is to build the subcatchments. After building the map should depic
 The Subcatchment Delineation Control Component should provide summary information about the watershed.
 ![Subcatchment summary](https://user-images.githubusercontent.com/3652906/68887461-e5b30b00-06cd-11ea-8047-894eadfd741e.png)
 
+## TOPAZ Subcatchment and Channel Numbering
+
+TOPAZ uses a unique numbering scheme where all the subcatchments end with "1," "2," or "3" and all the channels end with "4." Subcatchments to the right of a junction end with "2," and subcatchments to the left and with "3." Subcatchments that drain into a channel end with "1." Subcatchments and channels that are closer to the outlet have lower numbers and 
+
