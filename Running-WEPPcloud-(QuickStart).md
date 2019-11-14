@@ -8,7 +8,7 @@ FireFox and Chrome are recommended for the most reliable experience. Microsoft E
 
 ## Creating a Project
 WEPPcloud projects are also referred to as runs, as in _model runs_. To start a project click on the "Start WEPPcloud Run" button.
-![Start WEPPcloud Run](images.githubusercontent.com/3652906/68882533-30c82080-06c4-11ea-8274-9fd3dd7c03d0.png)
+![Start WEPPcloud Run](https://user-images.githubusercontent.com/3652906/68882533-30c82080-06c4-11ea-8274-9fd3dd7c03d0.png)
 
 This creates a new project folder on the server.
 
