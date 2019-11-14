@@ -3,11 +3,12 @@
 `wepppy` is an open-source Python package for running the Water Erosion Prediction Project (WEPP) model. WEPP is a physically based erosion model based on hydrology, plant science, and erosion mechanics. `wepppy` provides the functionality to support WEPPcloud, an online interface for running WEPP. This functionality includes:
 * acquisition and processing of input datasets
 * hillslope delineation using TOPAZ
-* hillslope abstraction
+* hillslope abstraction in Python
 * generation of climate files using CLIGEN
-* acquitition and analysis of WEPP outputs
+* generation of soil files from SURGO and STATSGO databases
+* acquisition and analysis of WEPP outputs
 * implementation of additional models based on WEPP outputs (Ash, Debris Flow)
-
+* eliminates dependency on TopWEPP2 (a.k.a. TopWEPP, prepwepp)
 
 # The WEPP model
 
