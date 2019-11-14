@@ -38,3 +38,21 @@ If the process fails the yellow box should be populated with error information. 
 
 ![Channel Delineation](https://user-images.githubusercontent.com/3652906/68884749-a7ffb380-06c8-11ea-8e26-1b0a0e7ea857.png)
 
+The contents of the project folder can be viewed by clicking on the ⌘ icon to the top left. This launches the PowerUser Panel.
+![PowerUser Panel](https://user-images.githubusercontent.com/3652906/68885514-2d379800-06ca-11ea-9a7d-890f898fb601.png)
+
+If we select "/" under the Directory Views we can see the contents of the project directory.
+[https://user-images.githubusercontent.com/3652906/68885688-7be53200-06ca-11ea-95bf-7c0d6b1e9150.png](Project Directory Browsing)
+
+If we look in the dem folder we can see the raster "dem.tif" as well as a topaz folder.
+[dem](https://user-images.githubusercontent.com/3652906/68885829-c49ceb00-06ca-11ea-8c30-278f79d4f646.png)
+
+The topaz folder contains ASCII map outputs from TOPAZ as well as TOPAZ report files (.RPT) and input files (.INP). The .OUT files are binary files that are used by other TOPAZ executables.
+![topaz folder](https://user-images.githubusercontent.com/3652906/68885939-f3b35c80-06ca-11ea-95bf-ac1d82339e41.png)
+
+Any of these resources can be downloaded from the browsing interface. Or the entire project can be downloaded as a zip archive by clicking on the download button on the project's top menu bar.
+
+# NoDb Model
+
+WEPPcloud project runs are designed to be self-contained and to not rely on a centralized database. This is accomplished by storing model run information in JSON (JavaScript Object Notation) files. These are the .nodb files in the project's root folder. The .nodb files are serialized Python class instances that greatly simplifies modeling from a programmatic perspective. Even for non-programmers these files can be informative. Loading the topaz.nodb shows the following:
+![topaz.nodb contents](https://user-images.githubusercontent.com/3652906/68886461-1b56f480-06cc-11ea-8291-d215764734c8.png)
