@@ -56,3 +56,21 @@ Any of these resources can be downloaded from the browsing interface. Or the ent
 
 WEPPcloud project runs are designed to be self-contained and to not rely on a centralized database. This is accomplished by storing model run information in JSON (JavaScript Object Notation) files. These are the .nodb files in the project's root folder. The .nodb files are serialized Python class instances that greatly simplifies modeling from a programmatic perspective. Even for non-programmers these files can be informative. Loading the topaz.nodb shows the following:
 ![topaz.nodb contents](https://user-images.githubusercontent.com/3652906/68886461-1b56f480-06cc-11ea-8291-d215764734c8.png)
+
+# Setting the Outlet Location
+The next step is to specify the outlet location. Clicking the "Use Cursor..." button will enable the outlet selection tool for the map. Selecting a drainage location on a channel will set the outlet point.  
+![Setting Outlet](https://user-images.githubusercontent.com/3652906/68886637-6ec94280-06cc-11ea-94f3-5fca71269ba8.png)
+
+After setting the outlet location a blue pin should appear on the map and the Outlet Control Component should list the outlet location.
+![Map with outlet location set](https://user-images.githubusercontent.com/3652906/68886970-0169e180-06cd-11ea-92b6-7e5ca1efad3e.png)
+
+![Outlet Control after setting location](https://user-images.githubusercontent.com/3652906/68887056-23fbfa80-06cd-11ea-8604-4d33ec9937a0.png)
+
+# Subcatchment Delineation
+
+The next step is to build the subcatchments. After building the map should depict the subcatchments. Subcatchment details can be viewed by selecting the magnifying glass tab on the pane to the right of the map. This enables the selection detail tool. Clicking on a subcatchment will populated the details panel.
+![Map with subcatchments](https://user-images.githubusercontent.com/3652906/68887202-6e7d7700-06cd-11ea-92a7-6044eea0188e.png)
+
+The Subcatchment Delineation Control Component should provide summary information about the watershed.
+![Subcatchment summary](https://user-images.githubusercontent.com/3652906/68887461-e5b30b00-06cd-11ea-8047-894eadfd741e.png)
+
