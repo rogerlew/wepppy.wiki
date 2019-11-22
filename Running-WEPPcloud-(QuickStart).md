@@ -76,5 +76,11 @@ The Subcatchment Delineation Control Component should provide summary informatio
 
 ## TOPAZ Subcatchment and Channel Numbering
 
-TOPAZ uses a unique numbering scheme where all the subcatchments end with "1," "2," or "3" and all the channels end with "4." Subcatchments to the right of a junction end with "2," and subcatchments to the left and with "3." Subcatchments that drain into a channel end with "1." Subcatchments and channels that are closer to the outlet have lower numbers and 
+TOPAZ uses a unique numbering scheme where all the subcatchments end with "1," "2," or "3" and all the channels end with "4." Subcatchments to the right of a junction end with "2," and subcatchments to the left and with "3." Subcatchments that drain into a channel end with "1." Subcatchments and channels that are closer to the outlet have lower numbers.
+
+## Hillslope Abstraction
+
+TOPAZ produces raster maps that define the boundary of the catchment, the channels, the hillslope boundaries, and slope aspect and magnitude. These maps are used to parameterized abstracted hillslopes with length, width, and slope profiles based on the method described by Cochrane (####). The procedure for abstracting hillslopes is implemented in Python and part of wepppy.
+
+
 
