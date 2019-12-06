@@ -82,7 +82,7 @@ TOPAZ uses a unique numbering scheme where all the subcatchments end with "1," "
 
 TOPAZ produces raster maps that define the boundary of the catchment, the channels, the hillslope boundaries, and slope aspect and magnitude. These maps are used to parameterized abstracted hillslopes with length, width, and slope profiles based on the method described by Cochrane (####). The procedure for abstracting hillslopes is implemented in Python and part of wepppy.
 
-# Landuse Building
+# Landuse
 
 WEPP is capable of modeling a variety of landuse conditions and scenarios including agricultural rotations, bare land, rangelands, and forests under disturbed and undisturbed conditions. WEPPcloud has a database of WEPP managements, and uses the National Land Cover Database (NLCD) to assign managements to hillslopes. After building a summary table is provided for reviewing the managements within the catchment.
 
@@ -93,4 +93,10 @@ The landuse covers are assigned from the management database. The cover values c
 
 ![Modifying landuse cover](https://user-images.githubusercontent.com/3652906/70350832-66bc7880-181c-11ea-9c4c-48747164a57f.png)
 
+The landuses can be viewed on the map by selecting the "Dominant Landcover" layer on the layer tab to the right of the map.
+![Viewing Landuses](https://user-images.githubusercontent.com/3652906/70351880-bdc34d00-181e-11ea-98d6-0adadd9e153d.png)
 
+# Soils
+
+WEPPcloud builds WEPP 7778 soil files parameterized from the USDA's SSURGO/STATSGO database. After building a summary table is provided for reviewing the soils within the catchment. The soils file names are taken from the SSURGO/STATSGO MUKEYs.
+![Soil Building](https://user-images.githubusercontent.com/3652906/70351636-3970ca00-181e-11ea-99af-70b06c790c54.png)
