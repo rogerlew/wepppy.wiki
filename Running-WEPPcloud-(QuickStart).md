@@ -107,6 +107,18 @@ WEPP uses CLIGEN climate files as input. CLIGEN is a climate generator capable o
 
 ![Climate Station Selection](https://user-images.githubusercontent.com/3652906/70352648-7342d000-1820-11ea-8650-4189042ec4bd.png)
 
-The selection control lists the 10 best matching stations in descending order. After the station description in parenthesis is an ordinal ranking metric (lower is better) and the distance from the centroid of the catchment.
+The selection control lists the 10 best matching stations in descending order. After the station description in parenthesis is an ordinal ranking metric (lower is better) and the distance from the centroid of the catchment. The user can select any station in the list.
 
 ![Station Selection](https://user-images.githubusercontent.com/3652906/70352793-cc126880-1820-11ea-9f4a-dacdf452dc4e.png)
+
+# WEPP
+
+## Advanced Options
+
+### Flowpath Processing
+
+### Hourly Seepage
+
+### Baseflow Processing
+
+### Pollutant Processing
