@@ -80,7 +80,7 @@ TOPAZ uses a unique numbering scheme where all the subcatchments end with "1," "
 
 ## Hillslope Abstraction
 
-TOPAZ produces raster maps that define the boundary of the catchment, the channels, the hillslope boundaries, and slope aspect and magnitude. These maps are used to parameterized abstracted hillslopes with length, width, and slope profiles based on the method described by Cochrane (####). The procedure for abstracting hillslopes is implemented in Python and part of wepppy.
+TOPAZ produces raster maps that define the boundary of the catchment, the channels, the hillslope boundaries, and slope aspect and magnitude. These maps are used to parameterized abstracted hillslopes with length, width, and slope profiles based on the method described by Cochrane and Flanagan (2005). The procedure for abstracting hillslopes is implemented in Python and part of wepppy.
 
 # Landuse
 
@@ -122,3 +122,6 @@ The selection control lists the 10 best matching stations in descending order. A
 ### Baseflow Processing
 
 ### Pollutant Processing
+
+# References
+Cochrane, T.A., Flanagan, D.C. (2005) Effect of DEM Resolutions in the Runoff and Soil Loss Predictions of the WEPP Watershed Model. Transactions of the ASAE, 48(1), pp. 109-120.
