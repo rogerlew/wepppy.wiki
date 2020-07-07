@@ -5,7 +5,7 @@
 * hillslope delineation using TOPAZ
 * hillslope abstraction in Python
 * generation of climate files using CLIGEN
-* generation of soil files from SURGO and STATSGO databases
+* generation of soil files from SSURGO and STATSGO databases
 * acquisition and analysis of WEPP outputs
 * implementation of additional models based on WEPP outputs (Ash, Debris Flow)
 * eliminates dependency on TopWEPP2 (a.k.a. TopWEPP, prepwepp)
