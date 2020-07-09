@@ -6,6 +6,14 @@ The exact processing that takes place is dependent on the WEPPcloud interface be
 
 FireFox and Chrome are recommended for the most reliable experience. Microsoft Edge and Safari are also compatible. Internet Explorer is not recommended.
 
+## User Accounts
+
+WEPPcloud projects can be run anonymously. Anonymous runs are publically accessible and stored temporarily for up to 6 months. Users can create a free user account that will allow them to create private runs. By default runs are private and must be made public if users want them to be accessible by the URL. Users can also collaborate privately with other WEPPcloud users by adding members to the project.
+
+### Account creation
+
+To create an account click the "Register" button on the top of the homepage.
+
 ## Creating a Project
 WEPPcloud projects are also referred to as runs, as in _model runs_. To start a project click on the "Start WEPPcloud Run" button.
 ![Start WEPPcloud Run](https://user-images.githubusercontent.com/3652906/68882533-30c82080-06c4-11ea-8274-9fd3dd7c03d0.png)
