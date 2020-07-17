@@ -6,6 +6,7 @@
 ## Platform Architecture
 
 WEPPcloud is a Python Flask web interface for running WEPP (and other hydrological) models in the cloud (remote servers). WEPPcloud uses the `wepppy` library to acquire and process GIS data from a variety of sources. `wepppy` contains a scientific Python-based hillslope abstraction routine and functionality for running WEPP at the watershed scale. This eliminates the need for TopWEPP (a.k.a. TopWEPP2, prepwepp) and improves the flexibility and reliability of the process. WEPPcloud automates the delineation of hillslopes by running Digital Elevation Models (DEMs) through TOPAZ. The climates can be stochastically generated or observed daily climate input files are created with the assistance of CLIGEN. Additional climate processing functionality is available (dependent on the region) to spatialize climates on monthly gridded daily temperature minimums, maximums, and precipitations. In the US there is support for generating daily observed (historical) climate files from DAYMET or GRIDMET.
+![Platform Architecture](https://user-images.githubusercontent.com/3652906/87733873-d9fc7480-c785-11ea-8a03-3c64d0a3ec18.png)
 
 ## User Accounts
 
