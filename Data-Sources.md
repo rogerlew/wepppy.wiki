@@ -4,6 +4,8 @@
 
 ### USGS National Elevation Dataset (NED)
 
+Resolution 30m and 10m across the continuous US
+
 https://www.usgs.gov/core-science-systems/national-geospatial-program/national-map
 
 ## Soils
@@ -24,14 +26,35 @@ https://geodjango.mtri.org/rred/
 
 Srivastava, A., Flanagan, D. C., Frankenberger, J. R., and Engel, B. A. Updated climate database and impacts on WEPP model predictions. Soil and Water Conservation Society. 74 (4), 334-349. doi:10.2489/jswc.74.4.334
 
-### PRISM 30-year normals
+### Oregon State University PRISM 30-Year Normals
 
-### DAYMET
+https://prism.oregonstate.edu/normals/
 
-### GRIDMET
+Resolution
+
+### ORNL Daily Surface Weather and Climatological Summaries (DAYMET)
+
+https://daymet.ornl.gov
+
+Daily temperature maximums, minimums, and precipitation on a 1 km x 1 km grid
+
+### Climatology Lab GRIDMET
+
+http://www.climatologylab.org/gridmet.html
+
+Daily temperature maximums, minimums, and precipitation on a 4 km x 4 km grid
 
 ## Landuse
 
-### National Land Cover Database (NLCD)
+### USGS National Land Cover Database (NLCD) 2016
 
-### Shrubland
+https://www.usgs.gov/centers/eros/science/national-land-cover-database?qt-science_center_objects=0#qt-science_center_objects
+
+Default mapping from NLCD land cover to WEPP management:
+https://github.com/rogerlew/wepppy/blob/master/wepppy/wepp/management/data/map.json
+
+### MRLC Shrubland
+
+https://www.mrlc.gov/data
+
+Fractional cover layers used for RHEM interface
