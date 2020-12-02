@@ -1,7 +1,32 @@
 # WEPPcloud
 
-[WEPPcloud](https://wepp1.nkn.uidaho.edu/weppcloud) is an online interface that allows users to run WEPP, and other models, without explicit knowledge of GIS or even the area being modeled. WEPPcloud provides a set of interfaces and parameterization for a variety of modeling purposes.
+The Water Erosion Prediction Project (WEPP) model is a hydrology and erosion model wildly used by academics and land managers to assess the effects of land management changes on runoff and sediment yield. Even for advanced users, data preparation is a lengthy process that involves downloading various maps and datasets, and processing and saving the data in formats that are readable by the model. 
+[WEPPcloud](https://wepp1.nkn.uidaho.edu/weppcloud) is an online interface for the WEPP model that facilitates input data preparation and hydrologic simulations from any computer connected to the internet. The user can zoom in to a location, identify an area of interest, and delineate a watershed. Then based on a series of options that involve selection of soils, managements, and weather information from national or locally-stored databases, the user can quickly get estimates of runoff and soil erosion for their watershed of interest. Results are displayed in the web browser as text files and as geospatial maps and are also downloadable. Most hydrologic simulations can be completed within a few minutes, depending on the size of the watershed. 
 
+## Related Work
+
+### Windows WEPP
+
+Several WEPP interfaces are available for different applications. The USDA Agricultural Research Service National Soil Erosion Research Lab (NSERL) is the agency the manages the model development and handles all the updates and releases (Laflen et al., 1991; Flanagan and Nearing, 1995). The WEPP Windows interface can be ran on personal computers for individual hillslopes or small agricultural catchments. For a complete list of model documentation, updates, and other information related to the WEPP model see:
+[https://www.ars.usda.gov/midwest-area/west-lafayette-in/national-soil-erosion-research/docs/wepp/](https://www.ars.usda.gov/midwest-area/west-lafayette-in/national-soil-erosion-research/docs/wepp/)
+
+### NSERL WEPP Online
+
+NSERL is also the developer of an online interface for the WEPP model (Frankenberger et al., 2011), which allows the WEPP model to be set up for small watersheds and ran using a web browser: 
+[https://milford.nserl.purdue.edu/ol/wepp/verify.php](https://milford.nserl.purdue.edu/ol/wepp/verify.php)
+
+Additionally, researchers at NSERL are working on developing other online interfaces at both hillslope and watershed scales for land managers interested in evaluating the effects of runoff and erosion from various agricultural practices. 
+
+### GeoWEPP
+
+An ArcGIS version of the model (GeoWEPP, Renschler, C.S., 2003) has been developed for users that are familiar with GIS:
+[http://geowepp.geog.buffalo.edu](http://geowepp.geog.buffalo.edu)
+
+GeoWEPP guides users through a series of questions that facilitate data preparation and model runs. The model is ArcMap dependent and a user needs to update GeoWEPP with every ArcMap update. 
+
+### WEPPcloud
+
+Was mainly developed for forestry applications as a joint effort between University of Idaho and Forest Service Rocky Mountain Research Station, however, various parts of the interface were developed in collaboration with USDA ARS, Swansea University, and Michigan Technological University.
 
 ## Platform Architecture
 
